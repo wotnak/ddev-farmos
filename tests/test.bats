@@ -49,6 +49,7 @@ health_checks() {
     "drupal/core-composer-scaffold"
     "oomphinc/composer-installers-extender"
     "phpstan/extension-installer"
+    "symfony/runtime"
     "wikimedia/composer-merge-plugin"
   )
   for plugin in "${allowedPlugins[@]}"; do
